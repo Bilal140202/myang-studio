@@ -1,5 +1,7 @@
 # Myang Studio — Anti-AI-Slop YouTube Automation System
 
+> **Canonical copy: [ansaribilal14/myang-studio](https://github.com/ansaribilal14/myang-studio)**, updated 7 November 2026. This October copy is kept as history.
+
 A production system that turns a researched topic bank into finished, word-timed, hand-drawn-style YouTube Shorts / Reels — with a strict anti-AI-slop QA gate at every stage and a studio mascot (**Myang**, the fluffy archive clerk) as the brand face.
 
 **Final videos and all deliverable files are published via [GitHub Releases](../../releases) — see [DELIVERY.md](DELIVERY.md).**
